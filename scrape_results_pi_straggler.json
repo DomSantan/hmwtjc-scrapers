@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-11-29",
-  "started_at": "2026-11-29T03:17:36.538619+00:00",
-  "finished_at": "2026-11-29T11:39:25.495650+00:00",
-  "duration_minutes": 501.8,
+  "run_date": "2026-11-30",
+  "started_at": "2026-11-30T03:17:32.791804+00:00",
+  "finished_at": "2026-11-30T11:40:07.879542+00:00",
+  "duration_minutes": 502.6,
   "total_scrapers": 26,
   "ran": 1,
   "succeeded": 1,
@@ -14,7 +14,7 @@
       "status": "success",
       "records": 15597,
       "urls": 16282,
-      "duration_seconds": 30100
+      "duration_seconds": 30147
     }
   }
 }
