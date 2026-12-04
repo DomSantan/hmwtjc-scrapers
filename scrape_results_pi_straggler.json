@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-03",
-  "started_at": "2026-12-03T05:23:16.993638+00:00",
-  "finished_at": "2026-12-03T13:45:24.770398+00:00",
-  "duration_minutes": 502.1,
+  "run_date": "2026-12-04",
+  "started_at": "2026-12-04T04:49:02.316085+00:00",
+  "finished_at": "2026-12-04T13:10:30.503560+00:00",
+  "duration_minutes": 501.5,
   "total_scrapers": 26,
   "ran": 1,
   "succeeded": 1,
@@ -13,8 +13,8 @@
     "PlumbingSuperstore": {
       "status": "success",
       "records": 15599,
-      "urls": 16279,
-      "duration_seconds": 30119
+      "urls": 16278,
+      "duration_seconds": 30080
     }
   }
 }
