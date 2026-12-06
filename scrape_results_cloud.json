@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-04",
-  "started_at": "2026-12-04T23:31:23.365815+00:00",
-  "finished_at": "2026-12-05T02:19:31.660875+00:00",
-  "duration_minutes": 168.1,
+  "run_date": "2026-12-05",
+  "started_at": "2026-12-05T23:31:24.109358+00:00",
+  "finished_at": "2026-12-06T02:18:43.052235+00:00",
+  "duration_minutes": 167.3,
   "total_scrapers": 26,
   "ran": 10,
   "succeeded": 8,
@@ -20,55 +20,55 @@
       "status": "failed",
       "records": 0,
       "urls": 96,
-      "duration_seconds": 6
+      "duration_seconds": 8
     },
     "BetterBathrooms": {
       "status": "success",
-      "records": 1741,
-      "urls": 2307,
-      "duration_seconds": 116
+      "records": 1765,
+      "urls": 2302,
+      "duration_seconds": 82
     },
     "Geberit": {
       "status": "success",
-      "records": 8627,
+      "records": 8622,
       "urls": 1814,
-      "duration_seconds": 155
+      "duration_seconds": 145
     },
     "PipeDreamFittings": {
       "status": "success",
       "records": 19279,
       "urls": 3800,
-      "duration_seconds": 364
+      "duration_seconds": 156
     },
     "DrainageFittings": {
       "status": "success",
       "records": 585,
       "urls": 648,
-      "duration_seconds": 396
+      "duration_seconds": 399
     },
     "Wavin": {
       "status": "success",
       "records": 2851,
       "urls": 5533,
-      "duration_seconds": 935
+      "duration_seconds": 588
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 24448,
-      "urls": 24692,
-      "duration_seconds": 2621
+      "records": 24464,
+      "urls": 24710,
+      "duration_seconds": 2273
     },
     "DrainageCentral": {
       "status": "success",
-      "records": 27093,
+      "records": 27072,
       "urls": 3343,
-      "duration_seconds": 2921
+      "duration_seconds": 2699
     },
     "BoilerSparesUK": {
       "status": "success",
-      "records": 55015,
-      "urls": 81291,
-      "duration_seconds": 10081
+      "records": 55014,
+      "urls": 81290,
+      "duration_seconds": 10032
     }
   }
 }
