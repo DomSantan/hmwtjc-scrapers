@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-06",
-  "started_at": "2026-12-06T23:31:45.436560+00:00",
-  "finished_at": "2026-12-07T02:18:54.650190+00:00",
-  "duration_minutes": 167.2,
+  "run_date": "2026-12-07",
+  "started_at": "2026-12-07T23:31:24.061487+00:00",
+  "finished_at": "2026-12-08T02:18:26.087014+00:00",
+  "duration_minutes": 167.0,
   "total_scrapers": 26,
   "ran": 10,
   "succeeded": 8,
@@ -20,55 +20,55 @@
       "status": "failed",
       "records": 0,
       "urls": 96,
-      "duration_seconds": 6
+      "duration_seconds": 7
     },
     "BetterBathrooms": {
       "status": "success",
-      "records": 1948,
-      "urls": 2298,
-      "duration_seconds": 52
+      "records": 1634,
+      "urls": 3250,
+      "duration_seconds": 155
     },
     "Geberit": {
       "status": "success",
       "records": 8622,
-      "urls": 1814,
-      "duration_seconds": 134
+      "urls": 1813,
+      "duration_seconds": 178
     },
     "PipeDreamFittings": {
       "status": "success",
       "records": 19279,
       "urls": 3800,
-      "duration_seconds": 168
+      "duration_seconds": 221
     },
     "DrainageFittings": {
       "status": "success",
       "records": 585,
       "urls": 648,
-      "duration_seconds": 396
+      "duration_seconds": 397
     },
     "Wavin": {
       "status": "success",
-      "records": 2851,
-      "urls": 5533,
-      "duration_seconds": 486
+      "records": 2856,
+      "urls": 5537,
+      "duration_seconds": 534
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 24463,
-      "urls": 24709,
-      "duration_seconds": 1797
+      "records": 24457,
+      "urls": 24703,
+      "duration_seconds": 1264
     },
     "DrainageCentral": {
       "status": "success",
-      "records": 27072,
+      "records": 27093,
       "urls": 3343,
-      "duration_seconds": 2736
+      "duration_seconds": 3071
     },
     "BoilerSparesUK": {
       "status": "success",
-      "records": 55014,
-      "urls": 81290,
-      "duration_seconds": 10023
+      "records": 55007,
+      "urls": 81283,
+      "duration_seconds": 10016
     }
   }
 }
