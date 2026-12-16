@@ -17,6 +17,7 @@ EXTENSIONS = {
     **globals().get("EXTENSIONS", {}),
     "hmwtjc_ext.circuit_breaker.EmptyCircuitBreaker": 900,
     "hmwtjc_ext.progress_logger.ProgressLogger": 901,
+    "hmwtjc_ext.close_summary.CloseSummary": 902,
 }
 EMPTY_CIRCUIT_BREAKER_THRESHOLD = int(os.environ.get("CIRCUIT_BREAKER_THRESHOLD", "100"))
 
