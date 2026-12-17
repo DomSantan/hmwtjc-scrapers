@@ -22,6 +22,8 @@ class SitemapSpiderSpider(scrapy.Spider):
                               f"({len(response.body)} bytes) {response.text[:200]!r}")
             return
         response.selector.remove_namespaces()
-        product_sitemaps = response.xpath("//url/loc/text()").getall()
-        for sitemap_url in product_sitemaps:
-            yield {"url":sitemap_url}
+        # Product pages only (…_p_123.html). The sitemap also lists ~735 category
+        # pages (_c_) first, which yield no items and tripped the empty-response breaker.
+        for url in response.xpath("//url/loc/text()").getall():
+            if "_p_" in url:
+                yield {"url": url.strip()}
