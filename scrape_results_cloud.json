@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-22",
-  "started_at": "2026-12-22T23:31:32.303563+00:00",
-  "finished_at": "2026-12-23T02:18:15.022884+00:00",
-  "duration_minutes": 166.7,
+  "run_date": "2026-12-23",
+  "started_at": "2026-12-23T23:31:18.135908+00:00",
+  "finished_at": "2026-12-24T02:18:04.232019+00:00",
+  "duration_minutes": 166.8,
   "total_scrapers": 26,
   "ran": 10,
-  "succeeded": 7,
-  "failed": 3,
+  "succeeded": 8,
+  "failed": 2,
   "skipped_no_proxy": 0,
   "job": "cloud",
   "results": {
@@ -14,61 +14,61 @@
       "status": "failed",
       "records": 0,
       "urls": 0,
-      "duration_seconds": 1
-    },
-    "DrainageCentral": {
-      "status": "failed",
-      "records": 0,
-      "urls": 0,
-      "duration_seconds": 1
+      "duration_seconds": 2
     },
     "Screwfix": {
       "status": "failed",
       "records": 0,
       "urls": 96,
-      "duration_seconds": 4
+      "duration_seconds": 8
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 1196,
+      "records": 510,
       "urls": 24721,
-      "duration_seconds": 66
-    },
-    "PipeDreamFittings": {
-      "status": "success",
-      "records": 19346,
-      "urls": 3800,
-      "duration_seconds": 163
+      "duration_seconds": 36
     },
     "Geberit": {
       "status": "success",
       "records": 8599,
       "urls": 1810,
-      "duration_seconds": 190
+      "duration_seconds": 181
     },
     "BetterBathrooms": {
       "status": "success",
-      "records": 3537,
-      "urls": 5268,
-      "duration_seconds": 200
+      "records": 1709,
+      "urls": 5276,
+      "duration_seconds": 214
+    },
+    "PipeDreamFittings": {
+      "status": "success",
+      "records": 19346,
+      "urls": 3800,
+      "duration_seconds": 226
     },
     "Wavin": {
       "status": "success",
       "records": 2863,
       "urls": 5415,
-      "duration_seconds": 361
+      "duration_seconds": 394
     },
     "DrainageFittings": {
       "status": "success",
-      "records": 585,
-      "urls": 648,
-      "duration_seconds": 398
+      "records": 583,
+      "urls": 646,
+      "duration_seconds": 431
+    },
+    "DrainageCentral": {
+      "status": "success",
+      "records": 27093,
+      "urls": 3343,
+      "duration_seconds": 2504
     },
     "BoilerSparesUK": {
       "status": "success",
-      "records": 54959,
-      "urls": 81228,
-      "duration_seconds": 9996
+      "records": 54957,
+      "urls": 81226,
+      "duration_seconds": 9999
     }
   }
 }
