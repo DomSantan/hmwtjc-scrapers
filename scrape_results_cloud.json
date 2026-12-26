@@ -1,15 +1,21 @@
 {
-  "run_date": "2026-12-24",
-  "started_at": "2026-12-24T23:31:18.809183+00:00",
-  "finished_at": "2026-12-25T02:17:54.191519+00:00",
-  "duration_minutes": 166.6,
+  "run_date": "2026-12-25",
+  "started_at": "2026-12-25T23:31:31.412166+00:00",
+  "finished_at": "2026-12-26T02:19:28.476476+00:00",
+  "duration_minutes": 168.0,
   "total_scrapers": 26,
   "ran": 10,
-  "succeeded": 8,
-  "failed": 2,
+  "succeeded": 7,
+  "failed": 3,
   "skipped_no_proxy": 0,
   "job": "cloud",
   "results": {
+    "DrainageCentral": {
+      "status": "failed",
+      "records": 0,
+      "urls": 0,
+      "duration_seconds": 1
+    },
     "Selco": {
       "status": "failed",
       "records": 0,
@@ -24,51 +30,45 @@
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 2245,
-      "urls": 24747,
-      "duration_seconds": 114
+      "records": 430,
+      "urls": 24746,
+      "duration_seconds": 26
     },
     "PipeDreamFittings": {
       "status": "success",
       "records": 19346,
       "urls": 3800,
-      "duration_seconds": 143
+      "duration_seconds": 165
     },
     "Geberit": {
       "status": "success",
       "records": 8597,
       "urls": 1810,
-      "duration_seconds": 162
+      "duration_seconds": 184
+    },
+    "BetterBathrooms": {
+      "status": "success",
+      "records": 3815,
+      "urls": 5325,
+      "duration_seconds": 196
     },
     "Wavin": {
       "status": "success",
       "records": 2863,
       "urls": 5415,
-      "duration_seconds": 397
+      "duration_seconds": 322
     },
     "DrainageFittings": {
       "status": "success",
       "records": 583,
       "urls": 646,
-      "duration_seconds": 401
-    },
-    "BetterBathrooms": {
-      "status": "success",
-      "records": 5221,
-      "urls": 5315,
-      "duration_seconds": 1242
-    },
-    "DrainageCentral": {
-      "status": "success",
-      "records": 27093,
-      "urls": 3343,
-      "duration_seconds": 2878
+      "duration_seconds": 452
     },
     "BoilerSparesUK": {
       "status": "success",
       "records": 54957,
       "urls": 81225,
-      "duration_seconds": 9987
+      "duration_seconds": 10071
     }
   }
 }
