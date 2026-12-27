@@ -1,12 +1,12 @@
 {
-  "run_date": "2026-12-25",
-  "started_at": "2026-12-25T23:31:31.214811+00:00",
-  "finished_at": "2026-12-26T05:14:32.656403+00:00",
-  "duration_minutes": 343.0,
+  "run_date": "2026-12-26",
+  "started_at": "2026-12-26T23:31:22.617967+00:00",
+  "finished_at": "2026-12-27T02:11:18.049444+00:00",
+  "duration_minutes": 159.9,
   "total_scrapers": 26,
   "ran": 15,
-  "succeeded": 14,
-  "failed": 1,
+  "succeeded": 13,
+  "failed": 2,
   "skipped_no_proxy": 0,
   "job": "pi_main",
   "results": {
@@ -20,85 +20,85 @@
       "status": "success",
       "records": 5402,
       "urls": 2502,
-      "duration_seconds": 130
+      "duration_seconds": 115
     },
     "MaterialsMarket": {
       "status": "success",
       "records": 3065,
       "urls": 3135,
-      "duration_seconds": 259
+      "duration_seconds": 270
     },
     "BandQ": {
       "status": "success",
-      "records": 2397,
+      "records": 2465,
       "urls": 211320,
-      "duration_seconds": 947
-    },
-    "PipeKit": {
-      "status": "success",
-      "records": 1731,
-      "urls": 4221,
-      "duration_seconds": 1116
+      "duration_seconds": 1004
     },
     "PlumbNation": {
       "status": "success",
-      "records": 16409,
+      "records": 16399,
       "urls": 16421,
-      "duration_seconds": 1753
+      "duration_seconds": 1812
     },
     "Toolstation": {
       "status": "success",
       "records": 163782,
       "urls": 46468,
-      "duration_seconds": 1882
+      "duration_seconds": 1916
+    },
+    "PipeKit": {
+      "status": "success",
+      "records": 2648,
+      "urls": 4221,
+      "duration_seconds": 2913
     },
     "Plumbworld": {
-      "status": "success",
-      "records": 15180,
-      "urls": 15181,
-      "duration_seconds": 985
+      "status": "failed",
+      "records": 0,
+      "urls": 0,
+      "duration_seconds": 1
     },
     "Jewson": {
       "status": "success",
       "records": 15574,
       "urls": 15591,
-      "duration_seconds": 1362
+      "duration_seconds": 1285
     },
     "PlasticPipeShop": {
       "status": "success",
-      "records": 4317,
+      "records": 4303,
       "urls": 4317,
-      "duration_seconds": 3611
+      "duration_seconds": 3770
+    },
+    "Wolseley": {
+      "status": "success",
+      "records": 3923,
+      "urls": 26965,
+      "duration_seconds": 2081
     },
     "CityPlumbing": {
       "status": "success",
-      "records": 80918,
+      "records": 80920,
       "urls": 81188,
-      "duration_seconds": 4155
+      "duration_seconds": 4229
     },
     "HeatAndPlumb": {
       "status": "success",
-      "records": 42685,
+      "records": 42691,
       "urls": 19277,
-      "duration_seconds": 1829
+      "duration_seconds": 1726
     },
     "BES": {
       "status": "success",
       "records": 16479,
       "urls": 15145,
-      "duration_seconds": 9215
+      "duration_seconds": 9273
     },
     "Wickes": {
       "status": "success",
       "records": 7038,
       "urls": 7041,
-      "duration_seconds": 8641
-    },
-    "Wolseley": {
-      "status": "success",
-      "records": 23309,
-      "urls": 26965,
-      "duration_seconds": 19458
+      "duration_seconds": 8587
     }
   }
 }
