@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-26",
-  "started_at": "2026-12-26T23:31:28.797905+00:00",
-  "finished_at": "2026-12-27T02:18:31.115129+00:00",
-  "duration_minutes": 167.0,
+  "run_date": "2026-12-27",
+  "started_at": "2026-12-27T23:31:35.424679+00:00",
+  "finished_at": "2026-12-28T02:18:26.480052+00:00",
+  "duration_minutes": 166.9,
   "total_scrapers": 26,
   "ran": 10,
   "succeeded": 8,
@@ -20,55 +20,55 @@
       "status": "failed",
       "records": 0,
       "urls": 96,
-      "duration_seconds": 5
+      "duration_seconds": 8
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 301,
+      "records": 1043,
       "urls": 24746,
-      "duration_seconds": 21
+      "duration_seconds": 68
+    },
+    "BetterBathrooms": {
+      "status": "success",
+      "records": 3777,
+      "urls": 5315,
+      "duration_seconds": 148
     },
     "Geberit": {
       "status": "success",
       "records": 8597,
       "urls": 1810,
-      "duration_seconds": 129
+      "duration_seconds": 153
     },
     "PipeDreamFittings": {
       "status": "success",
       "records": 19346,
       "urls": 3800,
-      "duration_seconds": 136
-    },
-    "BetterBathrooms": {
-      "status": "success",
-      "records": 4028,
-      "urls": 5321,
-      "duration_seconds": 150
+      "duration_seconds": 194
     },
     "Wavin": {
       "status": "success",
       "records": 2863,
       "urls": 5415,
-      "duration_seconds": 384
+      "duration_seconds": 393
     },
     "DrainageFittings": {
       "status": "success",
       "records": 583,
       "urls": 646,
-      "duration_seconds": 397
+      "duration_seconds": 549
     },
     "DrainageCentral": {
       "status": "success",
-      "records": 27072,
+      "records": 27093,
       "urls": 3343,
-      "duration_seconds": 2610
+      "duration_seconds": 2455
     },
     "BoilerSparesUK": {
       "status": "success",
       "records": 54957,
       "urls": 81225,
-      "duration_seconds": 10017
+      "duration_seconds": 10006
     }
   }
 }
