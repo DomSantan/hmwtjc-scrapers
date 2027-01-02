@@ -1,8 +1,8 @@
 {
-  "run_date": "2026-12-31",
-  "started_at": "2026-12-31T23:31:18.506550+00:00",
-  "finished_at": "2027-01-01T02:17:49.452017+00:00",
-  "duration_minutes": 166.5,
+  "run_date": "2027-01-01",
+  "started_at": "2027-01-01T23:31:21.982179+00:00",
+  "finished_at": "2027-01-02T02:17:55.395039+00:00",
+  "duration_minutes": 166.6,
   "total_scrapers": 26,
   "ran": 10,
   "succeeded": 8,
@@ -20,55 +20,55 @@
       "status": "failed",
       "records": 0,
       "urls": 96,
-      "duration_seconds": 7
+      "duration_seconds": 8
     },
     "VictorianPlumbing": {
       "status": "success",
-      "records": 85,
-      "urls": 24733,
-      "duration_seconds": 17
+      "records": 94,
+      "urls": 24742,
+      "duration_seconds": 20
+    },
+    "BetterBathrooms": {
+      "status": "success",
+      "records": 4275,
+      "urls": 5305,
+      "duration_seconds": 127
+    },
+    "Geberit": {
+      "status": "success",
+      "records": 8582,
+      "urls": 1809,
+      "duration_seconds": 143
     },
     "PipeDreamFittings": {
       "status": "success",
       "records": 19346,
       "urls": 3800,
-      "duration_seconds": 157
-    },
-    "Geberit": {
-      "status": "success",
-      "records": 8597,
-      "urls": 1809,
-      "duration_seconds": 187
-    },
-    "BetterBathrooms": {
-      "status": "success",
-      "records": 3633,
-      "urls": 5302,
-      "duration_seconds": 230
+      "duration_seconds": 156
     },
     "Wavin": {
       "status": "success",
       "records": 2866,
       "urls": 5421,
-      "duration_seconds": 303
+      "duration_seconds": 282
     },
     "DrainageFittings": {
       "status": "success",
       "records": 583,
       "urls": 646,
-      "duration_seconds": 406
+      "duration_seconds": 427
     },
     "DrainageCentral": {
       "status": "success",
       "records": 27072,
       "urls": 3343,
-      "duration_seconds": 2792
+      "duration_seconds": 2611
     },
     "BoilerSparesUK": {
       "status": "success",
       "records": 54956,
       "urls": 81223,
-      "duration_seconds": 9985
+      "duration_seconds": 9988
     }
   }
 }
